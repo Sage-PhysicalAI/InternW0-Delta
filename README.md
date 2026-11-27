@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://internrobotics.github.io/InternW0-Delta/"><b>🌐 Project page</b></a> ·
+  <a href="https://sage-physicalai.github.io/InternW0-Delta/"><b>🌐 Project page</b></a> ·
   <a href="https://arxiv.org/abs/2609.31394"><b>📄 Paper / arXiv</b></a> ·
-  <b>🤗 Hugging Face</b> (coming soon)
+  <a href="https://huggingface.co/InternRobotics/InternW0-Delta-Base"><b>🤗 Hugging Face</b></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@ The repository covers data preparation, pretraining, 4D distillation, post-train
 Use Linux, Python 3.11, a CUDA GPU, and FFmpeg. DeepSpeed extensions require a C++ compiler and a matching CUDA toolkit.
 
 ```bash
-git clone https://github.com/InternRobotics/InternW0-Delta.git
+git clone https://github.com/sage-physicalai/InternW0-Delta.git
 cd InternW0-Delta
 python3.11 -m venv .venv
 source .venv/bin/activate

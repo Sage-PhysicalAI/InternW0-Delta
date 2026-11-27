@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://internrobotics.github.io/InternW0-Delta/"><b>🌐 项目主页</b></a> ·
+  <a href="https://sage-physicalai.github.io/InternW0-Delta/"><b>🌐 项目主页</b></a> ·
   <a href="https://arxiv.org/abs/2609.31394"><b>📄 论文 / arXiv</b></a> ·
-  <b>🤗 Hugging Face</b> (待发布)
+  <a href="https://huggingface.co/InternRobotics/InternW0-Delta-Base"><b>🤗 Hugging Face</b></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@
 使用 Linux、Python 3.11、CUDA GPU 和 FFmpeg。DeepSpeed 扩展需要 C++ 编译器与匹配的 CUDA toolkit。
 
 ```bash
-git clone https://github.com/InternRobotics/InternW0-Delta.git
+git clone https://github.com/sage-physicalai/InternW0-Delta.git
 cd InternW0-Delta
 python3.11 -m venv .venv
 source .venv/bin/activate
